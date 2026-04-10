@@ -1,0 +1,7 @@
+{
+  "name": "intimacy-system",
+  "version": "1.0.0",
+  "description": "亲密度系统模块，追踪 AI 与用户的关系进度",
+  "author": "yoyodeer",
+  "license": "MIT"
+}
